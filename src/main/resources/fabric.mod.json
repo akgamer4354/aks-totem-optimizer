@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "akstotemoptimizer",
+  "version": "${version}",
+  "name": "AK's Totem Optimizer",
+  "description": "Client-side inventory synchronization safeguards for Totems of Undying.",
+  "authors": ["Akg4mer"],
+  "contact": {
+    "homepage": "https://www.youtube.com/@akgamer4354Xdev",
+    "discord": "https://discord.gg/KX9FVf94fK"
+  },
+  "icon": "mod_logo.png",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.akg4mer.akstotemoptimizer.TotemOptimizerClient"]
+  },
+  "mixins": [
+    {
+      "config": "akstotemoptimizer.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.akg4mer.akstotemoptimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientCommonNetworkHandlerMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "KeyboardMixin",
+    "SelectedSlotSyncAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
