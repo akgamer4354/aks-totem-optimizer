@@ -36,6 +36,9 @@ processResources {
     filesMatching('fabric.mod.json') {
         expand 'version': project.version
     }
+    filesMatching('akstotemoptimizer.version') {
+        expand 'version': project.version
+    }
 }
 
 tasks.withType(JavaCompile).configureEach {

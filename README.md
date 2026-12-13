@@ -42,6 +42,12 @@ Reproducible checks on a local or explicitly authorized server:
 
 Do not forge packets or bypass server protections when testing.
 
+## Update announcements
+
+The client checks the public GitHub latest-release endpoint once at startup. It only shows the supplied card for a newer stable release with a matching `akstotemoptimizer-...+mc1.21.11-fabric.jar` asset. Downloads are asynchronous and are checked for the expected file size, SHA-256 when GitHub provides one, the mod ID, release version, and the Minecraft `~1.21.11` dependency before being staged in `akstotemoptimizer-updates/<version>` under the game launch directory.
+
+Fabric does not provide a safe way for a running mod to replace its own loaded JAR across operating systems. After downloading, close Minecraft, replace the installed mod JAR with the verified staged JAR, and restart. If the repository has no published latest release or no matching asset, the card stays hidden.
+
 ## Author
 
 Created by Akg4mer. [YouTube](https://www.youtube.com/@akgamer4354Xdev) ·
